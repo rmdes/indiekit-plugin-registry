@@ -230,8 +230,8 @@ endpoints:
     default_enabled: true
   - key: donation
     package: "@rmdes/indiekit-endpoint-donation"
-    version: "^0.1.0-alpha.5"   # alpha.4: donation-campaign v2 block + public hardened stats API
-    default_enabled: true
+    version: "^0.1.0-alpha.6"   # alpha.6: no startup gate, indexes created at start
+    default_enabled: false      # only for v2.chardonsbleus.org, which enables it itself
   - key: bluesky-pds
     package: "@rmdes/indiekit-endpoint-bluesky-pds"
     version: "^0.1.0"
