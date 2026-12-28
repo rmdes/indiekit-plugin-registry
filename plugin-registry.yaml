@@ -71,62 +71,62 @@ core:
     version: "^1.0.0-beta.42"
   - key: store-file-system
     package: "@indiekit/store-file-system"
-    version: "^1.0.0-beta.27"   # @indiekit/* publishes betas; ^1.0.0 doesn't match prereleases
+    version: "^1.0.0-beta.32"   # @indiekit/* publishes betas; ^1.0.0 doesn't match prereleases
   - key: post-type-page
     package: "@rmdes/indiekit-post-type-page"
     version: "^1.0.5"
   - key: json-feed
     package: "@indiekit/endpoint-json-feed"
-    version: "^1.0.0-beta.25"   # @indiekit/* publishes betas; ^1.0.0 doesn't match prereleases
+    version: "^1.0.0-beta.32"   # @indiekit/* publishes betas; ^1.0.0 doesn't match prereleases
 
 post_types:
   - key: article
     package: "@indiekit/post-type-article"
-    version: "^1.0.0-beta.28"
+    version: "^1.0.0-beta.32"
     default_enabled: true
   - key: note
     package: "@indiekit/post-type-note"
-    version: "^1.0.0-beta.28"
+    version: "^1.0.0-beta.32"
     default_enabled: true
   - key: photo
     package: "@indiekit/post-type-photo"
-    version: "^1.0.0-beta.28"
+    version: "^1.0.0-beta.32"
     default_enabled: true
   - key: bookmark
     package: "@indiekit/post-type-bookmark"
-    version: "^1.0.0-beta.28"
+    version: "^1.0.0-beta.32"
     default_enabled: true
   - key: reply
     package: "@indiekit/post-type-reply"
-    version: "^1.0.0-beta.28"
+    version: "^1.0.0-beta.32"
     default_enabled: true
   - key: repost
     package: "@indiekit/post-type-repost"
-    version: "^1.0.0-beta.28"
+    version: "^1.0.0-beta.32"
     default_enabled: true
   - key: like
     package: "@indiekit/post-type-like"
-    version: "^1.0.0-beta.28"
+    version: "^1.0.0-beta.32"
     default_enabled: true
   - key: video
     package: "@indiekit/post-type-video"
-    version: "^1.0.0-beta.28"
+    version: "^1.0.0-beta.32"
     default_enabled: true
   - key: audio
     package: "@indiekit/post-type-audio"
-    version: "^1.0.0-beta.28"
+    version: "^1.0.0-beta.32"
     default_enabled: true
   - key: event
     package: "@indiekit/post-type-event"
-    version: "^1.0.0-beta.28"
+    version: "^1.0.0-beta.32"
     default_enabled: true
   - key: jam
     package: "@indiekit/post-type-jam"
-    version: "^1.0.0-beta.28"
+    version: "^1.0.0-beta.32"
     default_enabled: true
   - key: rsvp
     package: "@indiekit/post-type-rsvp"
-    version: "^1.0.0-beta.28"
+    version: "^1.0.0-beta.32"
     default_enabled: true
 
 syndicators:
@@ -154,7 +154,7 @@ endpoints:
     default_enabled: true
   - key: webmention-sender
     package: "@rmdes/indiekit-endpoint-webmention-sender"
-    version: "^1.2.0"  # 1.1.4: extract targets from the rendered page, not stored content
+    version: "^1.2.1"  # 1.1.4: extract targets from the rendered page, not stored content
     default_enabled: true
   - key: comments
     package: "@rmdes/indiekit-endpoint-comments"
@@ -162,15 +162,15 @@ endpoints:
     default_enabled: true
   - key: blogroll
     package: "@rmdes/indiekit-endpoint-blogroll"
-    version: "^1.2.0"
+    version: "^1.2.1"
     default_enabled: true
   - key: podroll
     package: "@rmdes/indiekit-endpoint-podroll"
-    version: "^1.1.0"
+    version: "^1.1.1"
     default_enabled: true
   - key: rss
     package: "@rmdes/indiekit-endpoint-rss"
-    version: "^1.3.0"   # 1.2.4: content field no longer prefills the stripping template
+    version: "^1.3.1"   # 1.2.4: content field no longer prefills the stripping template
     default_enabled: true
   - key: microsub
     package: "@rmdes/indiekit-endpoint-microsub"
@@ -182,7 +182,7 @@ endpoints:
     default_enabled: true
   - key: conversations
     package: "@rmdes/indiekit-endpoint-conversations"
-    version: "^2.5.0"
+    version: "^2.5.1"
     default_enabled: true
   - key: activitypub
     package: "@rmdes/indiekit-endpoint-activitypub"
@@ -210,15 +210,15 @@ endpoints:
     default_enabled: true
   - key: github
     package: "@rmdes/indiekit-endpoint-github"
-    version: "^1.4.0"  # 1.2.11: real PR titles, bounded featured fetch
+    version: "^1.4.1"  # 1.2.11: real PR titles, bounded featured fetch
     default_enabled: true
   - key: funkwhale
     package: "@rmdes/indiekit-endpoint-funkwhale"
-    version: "^1.1.0"
+    version: "^1.1.1"
     default_enabled: true
   - key: lastfm
     package: "@rmdes/indiekit-endpoint-lastfm"
-    version: "^1.1.0"
+    version: "^1.1.1"
     default_enabled: true
   - key: youtube
     package: "@rmdes/indiekit-endpoint-youtube"
