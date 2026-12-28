@@ -64,7 +64,7 @@ default_enabled: boolean                    # whether this is on by default
 
 **Library entries:**
 - `library: true` — installed but not listed in `indiekit.config.js` plugins array
-- Example: `@rmdes/indiekit-startup-gate` (helper used by background-task plugins)
+- No entry uses it at present (`@rmdes/indiekit-startup-gate`, the only one, was retired 2026-12-28)
 - Do NOT enable/disable per-site; always installed
 
 ## Version-Bump Workflow
