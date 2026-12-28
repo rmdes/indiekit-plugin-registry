@@ -23,10 +23,6 @@ core:
   - key: site-config
     package: "@rmdes/indiekit-endpoint-site-config"
     version: "^1.0.0-beta.36"
-  - key: startup-gate
-    package: "@rmdes/indiekit-startup-gate"
-    version: "^1.0.0"
-    library: true   # Helper library imported by other plugins; never listed in indiekit.config.js plugins array
   - key: auth
     package: "@indiekit/endpoint-auth"
     # NOT forked any more. @indiekit/endpoint-auth 1.0.0-beta.30 carries

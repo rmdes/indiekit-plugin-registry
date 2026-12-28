@@ -100,7 +100,7 @@ export function composeFromInputs(registry, manifest, basePackageJson, template)
   // Build indiekit.config.js plugins array
   // Skip 'overridden:true' (indiekit core auto-imports them; the package.json
   // overrides field swaps them to @rmdes forks at install time) and 'library:true'
-  // (helper libraries like startup-gate, never indiekit plugins).
+  // (helper libraries, never indiekit plugins).
   const pluginsArrayText = selected
     .filter((e) => !e.overridden && !e.library)
     .map((e) => `    "${e.package}",`)
