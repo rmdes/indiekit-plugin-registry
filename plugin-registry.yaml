@@ -182,7 +182,7 @@ endpoints:
     default_enabled: true
   - key: conversations
     package: "@rmdes/indiekit-endpoint-conversations"
-    version: "^2.6.0"
+    version: "^2.6.1"
     default_enabled: true
   - key: activitypub
     package: "@rmdes/indiekit-endpoint-activitypub"
