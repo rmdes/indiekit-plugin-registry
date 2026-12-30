@@ -166,7 +166,7 @@ endpoints:
     default_enabled: true
   - key: podroll
     package: "@rmdes/indiekit-endpoint-podroll"
-    version: "^1.1.1"
+    version: "^1.2.0"
     default_enabled: true
   - key: rss
     package: "@rmdes/indiekit-endpoint-rss"
