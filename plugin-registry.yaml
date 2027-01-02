@@ -19,6 +19,9 @@
 #   default_enabled  — whether this is on by default when a site doesn't list it
 
 # Core — always installed and loaded; cannot be disabled per-site
+# The @indiekit/* versions below are exact on purpose, and move together with the
+# ones in each deployment's package.json. With a range, the next rebuild for any
+# other reason would bring in a new Indiekit release.
 core:
   - key: site-config
     package: "@rmdes/indiekit-endpoint-site-config"
@@ -71,62 +74,62 @@ core:
     version: "^1.0.0-beta.42"
   - key: store-file-system
     package: "@indiekit/store-file-system"
-    version: "^1.0.0-beta.32"   # @indiekit/* publishes betas; ^1.0.0 doesn't match prereleases
+    version: "1.0.0-beta.32"
   - key: post-type-page
     package: "@rmdes/indiekit-post-type-page"
     version: "^1.0.5"
   - key: json-feed
     package: "@indiekit/endpoint-json-feed"
-    version: "^1.0.0-beta.32"   # @indiekit/* publishes betas; ^1.0.0 doesn't match prereleases
+    version: "1.0.0-beta.32"
 
 post_types:
   - key: article
     package: "@indiekit/post-type-article"
-    version: "^1.0.0-beta.32"
+    version: "1.0.0-beta.32"
     default_enabled: true
   - key: note
     package: "@indiekit/post-type-note"
-    version: "^1.0.0-beta.32"
+    version: "1.0.0-beta.32"
     default_enabled: true
   - key: photo
     package: "@indiekit/post-type-photo"
-    version: "^1.0.0-beta.32"
+    version: "1.0.0-beta.32"
     default_enabled: true
   - key: bookmark
     package: "@indiekit/post-type-bookmark"
-    version: "^1.0.0-beta.32"
+    version: "1.0.0-beta.32"
     default_enabled: true
   - key: reply
     package: "@indiekit/post-type-reply"
-    version: "^1.0.0-beta.32"
+    version: "1.0.0-beta.32"
     default_enabled: true
   - key: repost
     package: "@indiekit/post-type-repost"
-    version: "^1.0.0-beta.32"
+    version: "1.0.0-beta.32"
     default_enabled: true
   - key: like
     package: "@indiekit/post-type-like"
-    version: "^1.0.0-beta.32"
+    version: "1.0.0-beta.32"
     default_enabled: true
   - key: video
     package: "@indiekit/post-type-video"
-    version: "^1.0.0-beta.32"
+    version: "1.0.0-beta.32"
     default_enabled: true
   - key: audio
     package: "@indiekit/post-type-audio"
-    version: "^1.0.0-beta.32"
+    version: "1.0.0-beta.32"
     default_enabled: true
   - key: event
     package: "@indiekit/post-type-event"
-    version: "^1.0.0-beta.32"
+    version: "1.0.0-beta.32"
     default_enabled: true
   - key: jam
     package: "@indiekit/post-type-jam"
-    version: "^1.0.0-beta.32"
+    version: "1.0.0-beta.32"
     default_enabled: true
   - key: rsvp
     package: "@indiekit/post-type-rsvp"
-    version: "^1.0.0-beta.32"
+    version: "1.0.0-beta.32"
     default_enabled: true
 
 syndicators:
